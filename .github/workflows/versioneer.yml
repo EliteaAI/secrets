@@ -4,13 +4,14 @@ on:
   push:
     branches:
       - main
+      - 'release/**'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  call-reusable-workflow:
+  versioneer:
     uses: EliteaAI/actions/.github/workflows/versioneer.yml@main
     with:
       metadata_file: "metadata.json"
