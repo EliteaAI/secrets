@@ -1,6 +1,6 @@
 {
   "name": "Carrier Secrets RestAPI Plugin",
-  "version": "0.30",
+  "version": "0.31",
   "depends_on": [
     "shared"
   ],
